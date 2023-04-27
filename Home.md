@@ -8,5 +8,8 @@ An operator is used to manipulate individual data items and return a result. The
 
 ## Types of operters
 
+![types of operaters drawio](https://user-images.githubusercontent.com/116264695/234765746-621daf46-33e3-48a5-9073-6e513dd991c2.png)
+
+
 
 
