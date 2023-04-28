@@ -17,6 +17,13 @@ An operator is used to manipulate individual data items and return a result. The
 
 ![arithematic drawio](https://user-images.githubusercontent.com/116264695/235077182-51695825-ee6f-4f80-b0c3-68a14d8c2b8f.png)
 
+## Logical Operater 
+* Logical operators are symbols used in programming and mathematics to compare values or conditions.
+* They allow for the evaluation of two or more conditions and return a true or false result.
+
+![logical drawio](https://user-images.githubusercontent.com/116264695/235081327-e3df2382-774c-4ee5-ab7a-d52d7cc071cc.png)
+
+
 
 
 
