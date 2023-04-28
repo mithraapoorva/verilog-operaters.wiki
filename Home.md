@@ -13,3 +13,5 @@ An operator is used to manipulate individual data items and return a result. The
 
 
 
+
+
