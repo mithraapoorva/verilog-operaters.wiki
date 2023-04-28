@@ -10,6 +10,14 @@ An operator is used to manipulate individual data items and return a result. The
 
 ![types of operaters drawio](https://user-images.githubusercontent.com/116264695/234765746-621daf46-33e3-48a5-9073-6e513dd991c2.png)
 
+## Arithematic operater 
+* There are two types of operater :unary and binary
+* Unary operators: are operators that act upon a single operand to produce a new value.
+* A Binary operator is an operator that operates on two operands to produce a new value (result).
+
+![arithematic drawio](https://user-images.githubusercontent.com/116264695/235077182-51695825-ee6f-4f80-b0c3-68a14d8c2b8f.png)
+
+
 
 
 
