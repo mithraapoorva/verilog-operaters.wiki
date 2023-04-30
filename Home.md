@@ -29,6 +29,8 @@ An operator is used to manipulate individual data items and return a result. The
 * Relational operators compare numeric, character string, or logical data. The result of the comparison, either true ( 1 ) or false ( 0 ).
 * They are typically used in conditional expressions to test whether a condition is true, or not.
 
+![relational drawio](https://user-images.githubusercontent.com/116264695/235363977-d0f8bb84-567e-458a-b65b-2b4b2b883f9f.png)
+
 
 
 
