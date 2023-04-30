@@ -23,6 +23,12 @@ An operator is used to manipulate individual data items and return a result. The
 
 ![logical drawio](https://user-images.githubusercontent.com/116264695/235081327-e3df2382-774c-4ee5-ab7a-d52d7cc071cc.png)
 
+## Relational Operater
+
+* Operator that tests or defines some kind of relation between two entities.
+* Relational operators compare numeric, character string, or logical data. The result of the comparison, either true ( 1 ) or false ( 0 ).
+* They are typically used in conditional expressions to test whether a condition is true, or not.
+
 
 
 
