@@ -36,6 +36,9 @@ An operator is used to manipulate individual data items and return a result. The
 *  Perform bit-by-bit operation on two operands (except ∼).
 *  Logical operators result in logical 1, 0 or x.
 
+![bitwise drawio](https://user-images.githubusercontent.com/116264695/235368574-f19f239c-5c75-4cdd-8258-c83c527b12e0.png)
+
+
 
 
 
