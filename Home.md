@@ -31,6 +31,11 @@ An operator is used to manipulate individual data items and return a result. The
 
 ![relational drawio](https://user-images.githubusercontent.com/116264695/235363977-d0f8bb84-567e-458a-b65b-2b4b2b883f9f.png)
 
+## Bitwise operater 
+* A bitwise operator is an operator used to perform bitwise operations on bit patterns or binary numerals that involve the manipulation of individual bits.
+*  Perform bit-by-bit operation on two operands (except ∼).
+*  Logical operators result in logical 1, 0 or x.
+
 
 
 
