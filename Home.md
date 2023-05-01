@@ -54,6 +54,15 @@ An operator is used to manipulate individual data items and return a result. The
  
 ![concatenation drawio](https://user-images.githubusercontent.com/116264695/235435870-ede02f23-bc60-4b74-834e-bb0a611bae21.png)
 
+## Operater Precedence 
+
+![precedee drawio](https://user-images.githubusercontent.com/116264695/235446504-66ea1e78-7171-4fa5-89cc-905427702958.png)
+
+
+* Operaters on the same line has the same precedence.
+* All operater associate left to right in a expression except ?:.
+* Parenthesis can be used to change the precedence.
+ 
 
 
 
