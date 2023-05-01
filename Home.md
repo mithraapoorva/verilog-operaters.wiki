@@ -43,6 +43,9 @@ An operator is used to manipulate individual data items and return a result. The
  * A Reduction operator can help break down a task into various partial tasks by calculating partial results which can be used to obtain a final result.
 * Reduction operater accepts a single word operand and produce single bit as output.
 
+![reduc drawio](https://user-images.githubusercontent.com/116264695/235418497-bf7860e1-36d9-42f1-b9cd-c0db905c0131.png)
+
+
 
 
 
