@@ -38,6 +38,16 @@ An operator is used to manipulate individual data items and return a result. The
 
 ![bitwise drawio](https://user-images.githubusercontent.com/116264695/235368574-f19f239c-5c75-4cdd-8258-c83c527b12e0.png)
 
+## Reduction Operater
+
+ * A Reduction operator can help break down a task into various partial tasks by calculating partial results which can be used to obtain a final result.
+* Reduction operater accepts a single word operand and produce single bit as output.
+
+
+
+
+
+
 
 
 
